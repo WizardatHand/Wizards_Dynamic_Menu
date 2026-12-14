@@ -1,0 +1,22 @@
+# Godot editor and imported data
+.godot/
+.mono/
+
+# .NET build output
+bin/
+obj/
+artifacts/
+*.csproj.user
+
+# IDE and local user settings
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.sln.DotSettings.user
+
+# OS-generated files
+.DS_Store
+Thumbs.db
