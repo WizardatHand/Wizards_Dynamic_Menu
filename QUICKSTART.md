@@ -26,7 +26,7 @@ The examples use `WizardsDynamicMenu.MenuButton` to distinguish it from `Godot.M
 ### Option B: Godot Addon
 
 1. Download the addon files from the [public repository](https://github.com/WizardatHand/Wizards_Dynamic_Menu).
-2. Copy the repository's `plugin.cfg`, `plugin.gd`, `plugin.gd.uid`, `scripts/`, `scenes/`, `README.md`, and `LICENSE` into an addon folder in your Godot .NET project:
+2. Copy the repository's `addons/WizardsDynamicMenu/` folder into your Godot .NET project's `addons/` directory:
    ```
    your-godot-project/
    └── addons/

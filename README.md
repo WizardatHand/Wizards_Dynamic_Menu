@@ -4,7 +4,7 @@ Programmatically build dynamic menus in Godot using C#.
 
 ## Install
 
-Copy this `WizardsDynamicMenu` folder into your project's `addons/` directory. Open **Project → Project Settings → Plugins** and enable **Wizards Dynamic Menu**. The C# scripts are compiled as part of your Godot .NET project.
+Copy `addons/WizardsDynamicMenu/` from this repository into your project's `addons/` directory, or install it through the Godot Asset Library. Open **Project → Project Settings → Plugins** and enable **Wizards Dynamic Menu**. The C# scripts are compiled as part of your Godot .NET project.
 
 ## Quick start
 

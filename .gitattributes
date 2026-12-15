@@ -1,0 +1,4 @@
+# The Asset Library download should contain only the installable addon.
+/* export-ignore
+/addons !export-ignore
+/addons/** !export-ignore

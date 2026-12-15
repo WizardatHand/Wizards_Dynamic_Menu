@@ -6,7 +6,7 @@ The snippets use `WizardsDynamicMenu.MenuButton` to distinguish it from `Godot.M
 
 ## Quick Start
 
-Install the addon, including its `scenes/` and `scripts/` folders, into `addons/WizardsDynamicMenu/` in a Godot .NET project. Build the project, open an example scene under `addons/WizardsDynamicMenu/scenes/`, and press F6 to run it.
+Install the addon, including its `scenes/` and `scripts/` folders, into `addons/WizardsDynamicMenu/` in a Godot .NET project. Paths below are relative to that addon folder. Build the project, open an example scene under `addons/WizardsDynamicMenu/scenes/`, and press F6 to run it.
 
 ## Examples Overview
 
